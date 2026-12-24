@@ -1,14 +1,38 @@
 <!doctype html>
 <html lang="ja">
-<!-- Akasha RECORD Favicon -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akasha RECORD | アカーシャ記録帯</title>
+<meta name="description" content="Akasha RECORD — フリーイラストレーター Akasha（アカーシャ）のポートフォリオ。イラスト・Live2D・ボイスなどの制作作品と活動先をまとめています。">
+<link rel="canonical" href="https://akasha-nopperi.github.io/akasha-record-site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Akasha RECORD">
+<meta property="og:title" content="Akasha RECORD | アカーシャ記録帯">
+<meta property="og:description" content="フリーイラストレーター Akasha（アカーシャ）のポートフォリオ。制作作品と活動先のアーカイブ。">
+<meta property="og:url" content="https://akasha-nopperi.github.io/akasha-record-site/">
+<meta property="og:image" content="https://akasha-nopperi.github.io/akasha-record-site/assets/images/hero-eika.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16.png">
 <link rel="alternate icon" href="assets/favicon/favicon.ico">
 <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
 <link rel="manifest" href="assets/favicon/site.webmanifest">
-<meta name="theme-color" content="#d8354e">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#ffffff"><meta name="description" content="Akasha RECORD — Akasha(アカーシャ)のイラストとか諸々">
-<title>Akasha RECORD | アカーシャ記録帯</title><link rel="stylesheet" href="css/style.css"><script src="js/main.js" defer></script></head>
+<script>
+  // Apply the saved/OS theme before first paint to avoid a light flash.
+  try {
+    var storedTheme = localStorage.getItem('akasha-theme');
+    document.documentElement.dataset.theme =
+      storedTheme === 'dark' || storedTheme === 'light'
+        ? storedTheme
+        : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  } catch (e) { /* storage unavailable: fall back to light */ }
+</script>
+<link rel="stylesheet" href="css/style.css?v=20261224">
+<script src="js/main.js?v=20261224" defer></script>
+</head>
 <body><a class="skip" href="#main">本文へ移動</a>
 <header class="header"><a class="brand" href="#home">AKASHA<span> RECORD</span><small>アカーシャ記録帯</small></a>
 <nav aria-label="メインナビゲーション"><a href="#about">ABOUT</a><a href="#works">WORKS</a><a href="#character">CHARACTER</a><a href="#links">LINK</a></nav>
@@ -28,9 +52,10 @@
 
   <div class="hero-visual">
     <img
-      src="assets/images/hero-eika.webp"
+      src="assets/images/hero-eika-small.webp"
       alt="迦霄エイカのイラスト"
-      fetchpriority="high"
+      width="600" height="776"
+      fetchpriority="high" decoding="async"
     >
   </div>
 </section>
@@ -48,9 +73,10 @@
     </div>
     <div>
       <img class="profile-icon"
-           src="assets/images/profile-icon.png"
+           src="assets/images/profile-icon.webp"
            alt="Akashaのプロフィールアイコン"
-           loading="lazy">
+           width="336" height="336"
+           loading="lazy" decoding="async">
       <p>イラスト・動画編集・配信・Live2D制作・MYCOEIROINK（ボイス）など、幅広く活動しています。</p>
     </div>
   </div>
@@ -73,36 +99,40 @@
     <p>Skebで制作したイラストの作品を抜粋。</p>
 
     <div class="skeb-gallery">
-      <button class="work"
+      <button class="work" type="button"
         data-lightbox="assets/images/work01-01.webp"
-        data-caption="Skeb / WORK 01">
-        <img src="assets/images/work01-01.webp"
-          alt="Skeb代表作品 1" loading="lazy">
+        data-caption="Skeb / WORK 01"
+        aria-label="Skeb代表作品 1を拡大表示">
+        <img src="assets/images/thumbs/work01-01.webp"
+          alt="Skeb代表作品 1" width="480" height="783" loading="lazy" decoding="async">
       </button>
 
-      <button class="work"
+      <button class="work" type="button"
         data-lightbox="assets/images/work01-02.webp"
-        data-caption="Skeb / WORK 02">
-        <img src="assets/images/work01-02.webp"
-          alt="Skeb代表作品 2" loading="lazy">
+        data-caption="Skeb / WORK 02"
+        aria-label="Skeb代表作品 2を拡大表示">
+        <img src="assets/images/thumbs/work01-02.webp"
+          alt="Skeb代表作品 2" width="480" height="783" loading="lazy" decoding="async">
       </button>
 
-      <button class="work"
+      <button class="work" type="button"
         data-lightbox="assets/images/work01-03.webp"
-        data-caption="Skeb / WORK 03">
-        <img src="assets/images/work01-03.webp"
-          alt="Skeb代表作品 3" loading="lazy">
+        data-caption="Skeb / WORK 03"
+        aria-label="Skeb代表作品 3を拡大表示">
+        <img src="assets/images/thumbs/work01-03.webp"
+          alt="Skeb代表作品 3" width="480" height="783" loading="lazy" decoding="async">
       </button>
 
-      <button class="work"
+      <button class="work" type="button"
         data-lightbox="assets/images/work01-04.webp"
-        data-caption="Skeb / WORK 04">
-        <img src="assets/images/work01-04.webp"
-          alt="Skeb代表作品 4" loading="lazy">
+        data-caption="Skeb / WORK 04"
+        aria-label="Skeb代表作品 4を拡大表示">
+        <img src="assets/images/thumbs/work01-04.webp"
+          alt="Skeb代表作品 4" width="480" height="960" loading="lazy" decoding="async">
       </button>
     </div>
 
-    <a class="skeb-link"
+    <a class="more-link"
       href="https://skeb.jp/@Akasha"
       target="_blank"
       rel="noopener noreferrer">
@@ -118,35 +148,35 @@
   <p>BOOTHで公開・配布している立ち絵やピクセルアート素材など。</p>
 
   <div class="assets-gallery">
-    <button class="work"
+    <button class="work" type="button"
       data-lightbox="assets/images/work02-01.webp"
-      data-caption="のっぺりした四国めたん立ち絵">
-      <img src="assets/images/work02-01.webp"
+      aria-label="のっぺりした四国めたん立ち絵を拡大表示">
+      <img src="assets/images/thumbs/work02-01.webp"
         alt="のっぺりした四国めたん立ち絵"
-        loading="lazy">
+        width="480" height="270" loading="lazy" decoding="async">
       <span><b>のっぺりした四国めたん立ち絵</b></span>
     </button>
 
-    <button class="work"
+    <button class="work" type="button"
       data-lightbox="assets/images/work02-02.webp"
-      data-caption="Akasha式 ユニちゃん立ち絵（仮）">
-      <img src="assets/images/work02-02.webp"
+      aria-label="Akasha式 ユニちゃん立ち絵（仮）を拡大表示">
+      <img src="assets/images/thumbs/work02-02.webp"
         alt="Akasha式 ユニちゃん立ち絵"
-        loading="lazy">
+        width="480" height="339" loading="lazy" decoding="async">
       <span><b>Akasha式 ユニちゃん立ち絵（仮）</b></span>
     </button>
 
-    <button class="work"
+    <button class="work" type="button"
       data-lightbox="assets/images/work02-03.webp"
-      data-caption="偉業りのマウスカーソル">
-      <img src="assets/images/work02-03.webp"
+      aria-label="偉業りのマウスカーソルを拡大表示">
+      <img src="assets/images/thumbs/work02-03.webp"
         alt="偉業りのマウスカーソル"
-        loading="lazy">
+        width="480" height="480" loading="lazy" decoding="async">
       <span><b>偉業りのマウスカーソル</b></span>
     </button>
   </div>
 
-  <a class="skeb-link"
+  <a class="more-link"
     href="https://akasha-nopperi.booth.pm/"
     target="_blank"
     rel="noopener noreferrer">
@@ -170,9 +200,9 @@
       aria-label="法泉レイリの画像を拡大表示"
     >
       <img
-        src="assets/images/work03-reiri.webp"
+        src="assets/images/thumbs/work03-reiri.webp"
         alt="法泉レイリのキャラクターイラスト"
-        loading="lazy"
+        width="384" height="384" loading="lazy" decoding="async"
       >
     </button>
 
@@ -193,7 +223,7 @@
         </a>
 
         <a
-          href="https://sites.google.com/view/housenreiri?pli=1&amp;authuser=0"
+          href="https://sites.google.com/view/housenreiri"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -214,15 +244,15 @@
 
   <div class="character">
     <button
-      class="character-art"
-      data-lightbox="assets/images/eika-reference.jpg"
+      class="character-art" type="button"
+      data-lightbox="assets/images/eika-reference.webp"
       data-caption="迦霄エイカ — キャラクター三面図"
       aria-label="迦霄エイカの三面図を拡大表示"
     >
       <img
-        src="assets/images/eika-reference.jpg"
+        src="assets/images/thumbs/eika-reference.webp"
         alt="迦霄エイカのキャラクター三面図"
-        loading="lazy"
+        width="960" height="661" loading="lazy" decoding="async"
       >
     </button>
 
@@ -270,7 +300,7 @@
      href="https://www.nicovideo.jp/user/65553218"
      target="_blank" rel="noopener noreferrer">
     <div class="social-name">
-      <img src="https://www.google.com/s2/favicons?domain=nicovideo.jp&amp;sz=64" alt="">
+      <img src="assets/icons/niconico.png" alt="" width="64" height="64" loading="lazy" decoding="async">
       <b>niconico</b>
     </div>
     <span>動画・投稿 ↗</span>
@@ -280,7 +310,7 @@
      href="https://www.youtube.com/@Akasha-nopperi"
      target="_blank" rel="noopener noreferrer">
     <div class="social-name">
-      <img src="https://www.google.com/s2/favicons?domain=youtube.com&amp;sz=64" alt="">
+      <img src="assets/icons/youtube.png" alt="" width="64" height="64" loading="lazy" decoding="async">
       <b>YouTube</b>
     </div>
     <span>動画・配信 ↗</span>
@@ -290,7 +320,7 @@
      href="https://x.com/V0id_saga"
      target="_blank" rel="noopener noreferrer">
     <div class="social-name">
-      <img src="https://www.google.com/s2/favicons?domain=x.com&amp;sz=64" alt="">
+      <img src="assets/icons/x.png" alt="" width="64" height="64" loading="lazy" decoding="async">
       <b>X (Twitter)</b>
     </div>
     <span>メインSNS ↗</span>
@@ -300,7 +330,7 @@
      href="https://misskey.io/@Akasha"
      target="_blank" rel="noopener noreferrer">
     <div class="social-name">
-      <img src="https://www.google.com/s2/favicons?domain=misskey.io&amp;sz=64" alt="">
+      <img src="assets/icons/misskey.png" alt="" width="64" height="64" loading="lazy" decoding="async">
       <b>Misskey.io</b>
     </div>
     <span>サブSNS ↗</span>
@@ -310,7 +340,7 @@
      href="https://www.pixiv.net/users/67138877"
      target="_blank" rel="noopener noreferrer">
     <div class="social-name">
-      <img src="https://www.google.com/s2/favicons?domain=pixiv.net&amp;sz=64" alt="">
+      <img src="assets/icons/pixiv.png" alt="" width="64" height="64" loading="lazy" decoding="async">
       <b>pixiv</b>
     </div>
     <span>イラスト・作品 ↗</span>
@@ -320,7 +350,7 @@
      href="https://seiga.nicovideo.jp/user/illust/65553218"
      target="_blank" rel="noopener noreferrer">
     <div class="social-name">
-      <img src="https://www.google.com/s2/favicons?domain=seiga.nicovideo.jp&amp;sz=64" alt="">
+      <img src="assets/icons/seiga.png" alt="" width="64" height="64" loading="lazy" decoding="async">
       <b>ニコニコ静画</b>
     </div>
     <span>イラスト・作品 ↗</span>
@@ -330,7 +360,7 @@
      href="https://skeb.jp/@Akasha"
      target="_blank" rel="noopener noreferrer">
     <div class="social-name">
-      <img src="https://www.google.com/s2/favicons?domain=skeb.jp&amp;sz=64" alt="">
+      <img src="assets/icons/skeb.png" alt="" width="64" height="64" loading="lazy" decoding="async">
       <b>Skeb</b>
     </div>
     <span>コミッション ↗</span>
@@ -340,17 +370,17 @@
      href="https://akasha-nopperi.booth.pm/"
      target="_blank" rel="noopener noreferrer">
     <div class="social-name">
-      <img src="https://www.google.com/s2/favicons?domain=booth.pm&amp;sz=64" alt="">
+      <img src="assets/icons/booth.png" alt="" width="64" height="64" loading="lazy" decoding="async">
       <b>BOOTH</b>
     </div>
     <span>ショップ ↗</span>
   </a>
 
   <a class="social"
-     href="https://sites.google.com/view/housenreiri?pli=1&amp;authuser=0"
+     href="https://sites.google.com/view/housenreiri"
      target="_blank" rel="noopener noreferrer">
     <div class="social-name">
-      <img src="https://www.google.com/s2/favicons?domain=sites.google.com&amp;sz=64" alt="">
+      <img src="assets/icons/google-sites.png" alt="" width="64" height="64" loading="lazy" decoding="async">
       <b>法泉レイリ</b>
     </div>
     <span>法泉レイリ公式サイト ↗</span>
